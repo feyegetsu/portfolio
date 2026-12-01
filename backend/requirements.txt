@@ -1,6 +1,6 @@
 fastapi==0.164.0
 starlette==1.10.0
-uvicorn[standard]==0.54.0
+uvicorn[standard]==0.55.0
 SQLAlchemy==2.0.58
 alembic==1.20.1
 PyJWT==2.15.1
